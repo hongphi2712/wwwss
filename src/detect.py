@@ -6,7 +6,7 @@ model = tf.keras.models.load_model(
     "../model/wake_word_model.h5"
 )
 
-file = "../demo/test_audio.m4a"
+file = "../dataset/non_wake/clip_0.m4a"
 
 feature = extract_feature(file)
 

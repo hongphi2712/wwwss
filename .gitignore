@@ -1,4 +1,14 @@
 venv/
+.venv/
+.venv311/
 __pycache__/
 *.pyc
+*.pyo
 .DS_Store
+model/
+*.h5
+*.wav
+*.mp3
+*.m4a
+temp/
+node_modules/
